@@ -1,0 +1,45 @@
+body 
+{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: white;
+    background-image: url("sistemaSolar.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+h2 {
+    color: #4da6ff;
+    margin-bottom: 10px;
+}
+section {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    margin-bottom: 20px;
+}
+.resultado {
+    background: rgba(255,255,255,0.1);
+    border-left: 4px solid #4da6ff;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    color: #ffffff;
+}
+code {
+    background: rgba(255,255,255,0.15);
+    padding: 2px 4px;
+    border-radius: 3px;
+    color: #ffffff;
+}
